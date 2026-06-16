@@ -39,7 +39,7 @@
     "supertest": "^7.1.1",
     "tsup": "^8.5.0",
     "typescript": "5.8.2",
-    "vitest": "^3.0.5"
+    "vitest": "^3.2.6"
   },
   "dependencies": {
     "@ag-ui/client": "0.0.42",
@@ -48,7 +48,7 @@
     "@copilotkitnext/shared": "workspace:*",
     "cors": "^2.8.5",
     "express": "^4.21.2",
-    "hono": "^4.6.13",
+    "hono": "^4.12.25",
     "rxjs": "7.8.1"
   },
   "peerDependencies": {

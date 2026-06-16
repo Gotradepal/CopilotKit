@@ -33,7 +33,7 @@
     "eslint": "^9.30.0",
     "tsup": "^8.5.0",
     "typescript": "5.8.2",
-    "vitest": "^3.0.5"
+    "vitest": "^3.2.6"
   },
   "dependencies": {
     "@ag-ui/client": "0.0.42",
